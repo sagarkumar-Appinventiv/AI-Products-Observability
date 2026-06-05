@@ -4,7 +4,7 @@ A schema-driven conversation intelligence and analytics engine built to ingest, 
 
 ---
 
-## 📖 Core Philosophy & Architecture
+## Core Philosophy & Architecture
 
 Raw execution traces from LLM architectures are noisy, highly variable, and platform-dependent. The primary challenge is not the analysis itself, but representing this data in a standardized, reusable structure. 
 
@@ -16,7 +16,7 @@ By mapping messy, unstructured execution sequences to standard schemas, the plat
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Resilient Dual-Provider LLM Orchestrator**: Uses **Groq** (`llama-3.3-70b-versatile`) as the primary analysis engine with a fully automatic fallback to **OpenRouter** (`openai/gpt-oss-120b:free`).
 * **Instant Provider Bailout**: Detects `401 Unauthorized` or invalid API keys immediately and bails out to the fallback provider without wasting retry quotas.
@@ -27,7 +27,7 @@ By mapping messy, unstructured execution sequences to standard schemas, the plat
 
 ---
 
-## 🛠️ Setup & Installation
+## Setup & Installation
 
 ### 1. Prerequisites
 * Python 3.10+
@@ -65,7 +65,7 @@ LOG_LEVEL=INFO
 
 ---
 
-## 💻 Running the Platform
+## Running the Platform
 
 ### Start the FastAPI Web Server
 ```bash
@@ -80,7 +80,7 @@ python scripts/smoke_test.py
 
 ---
 
-## 📡 API Reference
+## API Reference
 
 ### Jobs & Ingestion
 * `POST /api/v1/jobs/run` - Manually trigger the batch trace ingestion, classification, analysis, and report generation pipeline.
