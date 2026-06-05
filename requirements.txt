@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+motor
+pymongo
+langsmith
+groq
+apscheduler
+python-dotenv
+pydantic
+pydantic-settings
+httpx

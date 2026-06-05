@@ -1,0 +1,22 @@
+# Environments
+.env
+.env.local
+.venv/
+venv/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Specifications & Private Docs
+mustfollow_v2.md
+mustfollow.md
+
+# OS files
+.DS_Store
+Thumbs.db
