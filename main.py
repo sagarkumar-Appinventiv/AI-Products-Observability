@@ -9,7 +9,8 @@ from api.routes import (
     metrics_router,
     reports_router,
     schemas_router,
-    threads_router, 
+    threads_router,
+    traces_router,
 )
 from config import settings
 from scheduler.batch_job import run_batch_job
@@ -73,6 +74,7 @@ app.include_router(metrics_router, prefix="/api/v1")
 app.include_router(reports_router, prefix="/api/v1")
 app.include_router(schemas_router, prefix="/api/v1")
 app.include_router(threads_router, prefix="/api/v1")
+app.include_router(traces_router, prefix="/api/v1")
 
 
 @app.get("/health")
